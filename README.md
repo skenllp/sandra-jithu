@@ -20,7 +20,7 @@ Best compliments: Jeena B. George.
 8. Best compliments & closing · 9. Share Invitation / Back to Top
 
 ## Before you publish
-- **Domain** — the placeholder `https://jithu-sandra.vercel.app` appears in `index.html` `<head>` in four places: `canonical`, `og:url`, `og:image`, `twitter:image`. Replace it with the real address. (The Share button always uses the address the guest is actually on, so it works regardless.)
+- **Domain** — the placeholder `https://sandra-jithu.vercel.app` appears in `index.html` `<head>` in four places: `canonical`, `og:url`, `og:image`, `twitter:image`. Replace it with the real address. (The Share button always uses the address the guest is actually on, so it works regardless.)
 - **Exact map pins** — the *Get Directions* buttons use Google Maps search links. For exact pins, paste the links into `CONFIG.maps` in `script.js` (`betrothal`, `wedding`, `reception`).
 - **Music** — see below. The bundled track is an original placeholder; replace it with a track you are licensed to use.
 - **WhatsApp preview** — `assets/share-sandra-jithu-2027.jpg` (1200 × 630, the supplied artwork). If you ever change it, save under a *new* file name and update both image tags (apps cache previews by URL). Re-share the link after deploying.
