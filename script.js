@@ -40,8 +40,8 @@
         uid: 'holy-matrimony-20270125',
         file: 'sandra-jithu-holy-matrimony.ics',
         title: 'Holy Matrimony of Dr. Sandra & Jithu',
-        location: 'Mar Beselios Gregorios Orthodox Valiyapally, Kalayapuram',
-        description: 'Holy Matrimony of Dr. Sandra Joemol Koshy and Jithu B. George at 11:00 AM, to be solemnised, God willing, by H.G. Dr. Geevarghese Mar Theophilos Metropolitan (Ahmedabad & Bombay Diocese). Wedding reception follows at the Church Auditorium, Mar Beselios Gregorios Orthodox Valiyapally, Kalayapuram.'
+        location: 'Mar Baselios Gregorios Orthodox Valiyapally, Kalayapuram',
+        description: 'Holy Matrimony of Dr. Sandra Joemol Koshy and Jithu B. George at 11:00 AM, to be solemnised, God willing, by H.G. Dr. Geevarghese Mar Theophilos Metropolitan (Ahmedabad & Bombay Diocese). Wedding reception follows at the Church Auditorium, Mar Baselios Gregorios Orthodox Valiyapally, Kalayapuram.'
       }
     }
   };
@@ -121,7 +121,7 @@
   const two = n => String(n).padStart(2, '0');
   const shareText = 'You are warmly invited to the Wedding & Betrothal of Dr. Sandra Joemol Koshy & Jithu B. George.\n' +
     'Betrothal — Thursday, 21 January 2027, 11:30 AM, St. Mary\'s Kadheeshtha Orthodox Church Auditorium, Thumpamon North, Pathanamthitta.\n' +
-    'Holy Matrimony — Monday, 25 January 2027, 11:00 AM, Mar Beselios Gregorios Orthodox Valiyapally, Kalayapuram.';
+    'Holy Matrimony — Monday, 25 January 2027, 11:00 AM, Mar Baselios Gregorios Orthodox Valiyapally, Kalayapuram.';
   if (video) {   // remember early failures (missing file etc.) so Open can fall back instantly
     const mark = () => { videoBroken = true; };
     video.addEventListener('error', mark);

@@ -7,8 +7,8 @@ Static site (HTML / CSS / vanilla JS) — no build step, no dependencies. Upload
 | | Ceremony | Venue |
 |---|---|---|
 | **Betrothal** | Thursday, 21 January 2027 · 11:30 AM IST | St. Mary's Kadheeshtha Orthodox Church Auditorium, Thumpamon North, Pathanamthitta District, Kerala |
-| **Holy Matrimony** | Monday, 25 January 2027 · 11:00 AM IST | Mar Beselios Gregorios Orthodox Valiyapally, Kalayapuram — officiated (God willing) by H.G. Dr. Geevarghese Mar Theophilos Metropolitan, Ahmedabad & Bombay Diocese |
-| **Reception** | Following the Holy Matrimony (no separate time) | Church Auditorium, Mar Beselios Gregorios Orthodox Valiyapally, Kalayapuram |
+| **Holy Matrimony** | Monday, 25 January 2027 · 11:00 AM IST | Mar Baselios Gregorios Orthodox Valiyapally, Kalayapuram — officiated (God willing) by H.G. Dr. Geevarghese Mar Theophilos Metropolitan, Ahmedabad & Bombay Diocese |
+| **Reception** | Following the Holy Matrimony (no separate time) | Church Auditorium, Mar Baselios Gregorios Orthodox Valiyapally, Kalayapuram |
 
 Best compliments: Jeena B. George.
 
